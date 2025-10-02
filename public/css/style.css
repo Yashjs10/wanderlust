@@ -1,0 +1,131 @@
+body{
+    font-family: "Plus Jakarta Sans", sans-serif !important; 
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+
+}
+
+
+.navbar{
+    height: 5rem;
+    background-color: #f8f9fa;
+}
+.fa-compass{
+    font-size: 2rem;
+    color: #fe424d;
+}
+.nav-link{
+    color: #222222 !important;
+}
+.f-info {
+    background: linear-gradient(135deg, #f5f5f5, #e0e0e0);
+    padding: 2rem 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    font-family: "Poppins", sans-serif;
+    color: #333;
+}
+
+/* Social Icons */
+.f-info-socials {
+    display: flex;
+    gap: 1.2rem;
+}
+
+.f-info-socials i {
+    font-size: 1.5rem;
+    color: #555;
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.f-info-socials i:hover {
+    color: #0077b5; /* e.g. LinkedIn blue, you can adjust */
+    transform: scale(1.2);
+}
+
+/* Footer Brand */
+.f-info-brand {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #444;
+}
+
+/* Links */
+.f-info-links {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.f-info-links a {
+    text-decoration: none;
+    color: #444;
+    font-size: 0.95rem;
+    transition: all 0.3s ease-in-out;
+}
+
+.f-info-links a:hover {
+    color: #0077b5;
+    text-decoration: underline;
+}
+
+
+.listing-card{
+    border: none !important;
+    margin-bottom: 2rem;
+}
+.card-img-top{
+    border-radius: 1rem;
+    width: 100% !important;
+    object-fit: cover !important;
+    height: 18rem;
+}
+.card-body{
+    padding: o !important;
+
+}
+.card-text p{
+    font-weight: 400;
+
+}
+.listing-link{
+    text-decoration: none;
+    color: #222222 !important;
+}
+.card-img-overlay{
+   opacity: 0 !important;
+}
+.card-img-overlay:hover{
+    opacity: 0.3 !important;
+    background-color: #f8f9fa;
+}
+
+.container{
+    flex: 1;
+
+}
+
+.add-btn{
+    background-color: #fe424d !important;
+    border: none !important;
+}
+
+.edit-btn{
+    background-color: #fe424d !important;
+    border: none !important;
+}
+
+.show-image{
+    height: 30vh;
+}
+.btns{
+    display: flex;
+}
+.show-card{
+    padding-left: 0;
+    padding-right: 0;
+}
